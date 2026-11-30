@@ -1,0 +1,15 @@
+﻿streamlit
+sqlalchemy>=2.0,<3.0
+cryptography
+argon2-cffi
+keyring
+pandas
+openpyxl
+reportlab
+plotly
+pillow
+python-dateutil
+pytest
+alembic
+
+sqlcipher3==0.6.5
